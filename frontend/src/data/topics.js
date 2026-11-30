@@ -4,7 +4,11 @@ import catScratching from '../assets/scratching-cat.png'
 import tailLanguageCat from '../assets/tail-language-cat.png'
 import catEarsAndEyes from '../assets/ears-and-eyes-cat.png'
 import catPurringAndMeowing from '../assets/purring-and-meowing-cat.png'
-
+import howCatsSeeTheWorld from '../assets/how-cats-see-the-world.png'
+import remarkableWhiskersCat from '../assets/remarkable-whiskers-cat.png'
+import howCatsBuildTrust from '../assets/how-cats-build-trust.png'
+import catsShowAffection from '../assets/how-cats-show-affection.png'
+import catSleeping from '../assets/why-cats-sleep-so-much.png'
 
 export const topics = {
     'the-science-behind-kneading': {
@@ -254,6 +258,8 @@ export const topics = {
     'how-cats-see-the-world': {
         category: 'Feline Senses',
         title: 'How cats see the world',
+        image: howCatsSeeTheWorld,
+        imgAlt: 'A warm cream-coloured cat with subtle caramel patches lying comfortably and looking slightly upwards with soft blue eyes.',
         introduction: 'Cats experience the world differently from us. Their eyes are specially adapted for spotting movement and seeing in low light, giving them a fascinating view of their surroundings.',
 
         article: [
@@ -293,6 +299,8 @@ export const topics = {
     'the-remarkable-power-of-whiskers': {
         category: 'Feline Senses',
         title: 'The remarkable power of whiskers',
+        image: remarkableWhiskersCat,
+        imgAlt: 'A fluffy white cat with subtle grey markings and pale golden eyes, sitting and looking upwards with long, prominent whiskers.',
         introduction: 'Those long, delicate whiskers are more than just a charming feline feature. They are highly sensitive tools that help cats explore their surroundings, sense movement and navigate the world around them.',
 
         article: [
@@ -331,6 +339,8 @@ export const topics = {
     'how-cats-build-trust': {
         category: 'Cats & Humans',
         title: 'How cats build trust',
+        image: howCatsBuildTrust,
+        imgAlt: 'A fluffy warm brown cat with a cream chest and muzzle, leaning forward to sniff an open palm offered by a seated person wearing a sage green top.',
         introduction: 'Trust between a cat and a human rarely happens overnight. It grows through patience, gentle interactions and the little everyday moments that help a cat feel safe and comfortable.',
 
         article: [
@@ -369,6 +379,8 @@ export const topics = {
     'how-cats-show-affection': {
         category: 'Cats & Humans',
         title: 'How cats show affection',
+        image: catsShowAffection,
+        imgAlt: 'A short-haired calico cat with soft green eyes sitting comfortably on a lap and looking up affectionately.',
         introduction: 'Cats may have a reputation for being independent, but they have plenty of ways to show they care. From gentle head bumps to slow blinks, their affection often appears in small, easily missed gestures.',
 
         article: [
@@ -407,6 +419,8 @@ export const topics = {
     'why-cats-sleep-so-much': {
         category: 'Everyday Cat Life',
         title: 'Why cats sleep so much',
+        image: catSleeping,
+        imgAlt: 'A mostly white cat with soft grey markings, sleeping peacefully with its front paws stretched out in a warm patch of sunlight.',
         introduction: 'If your cat seems to spend most of the day curled up asleep, you are certainly not alone. Cats are expert nappers, but there are some fascinating reasons behind all those cosy snoozes.',
 
         article: [
