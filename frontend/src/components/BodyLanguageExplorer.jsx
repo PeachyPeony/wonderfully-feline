@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import catBodyLanguage from '../assets/body-language-cat.png'
 
 const bodyAreas = [
     {
@@ -55,9 +56,48 @@ function BodyLanguageExplorer() {
 
             <div className="interactive-content">
                 <div className="body-language-stage">
-                    <p>Cat illustration will go here.</p>
+                    <div className="body-language-image-wrapper">
+                        <img
+                            src={catBodyLanguage}
+                            alt="A mostly white cat with soft grey patches, standing calmly facing left."
+                            className="body-language-cat" />
+                        <button
+                            type="button"
+                            className="body-language-hotspot body-language-hotspot--posture"
+                            onClick={() => setSelectedArea('posture')}
+                            aria-label="Explore body posture"
+                            aria-pressed={selectedArea === 'posture'}
+                        />
+                        <button
+                            type="button"
+                            className="body-language-hotspot body-language-hotspot--ears"
+                            onClick={() => setSelectedArea('ears')}
+                            aria-label="Explore ears"
+                            aria-pressed={selectedArea === 'ears'}
+                        />
+                        <button
+                            type="button"
+                            className="body-language-hotspot body-language-hotspot--eyes"
+                            onClick={() => setSelectedArea('eyes')}
+                            aria-label="Explore eyes"
+                            aria-pressed={selectedArea === 'eyes'}
+                        />
+                        <button
+                            type="button"
+                            className="body-language-hotspot body-language-hotspot--whiskers"
+                            onClick={() => setSelectedArea('whiskers')}
+                            aria-label="Explore whiskers"
+                            aria-pressed={selectedArea === 'whiskers'}
+                        />
+                        <button
+                            type="button"
+                            className="body-language-hotspot body-language-hotspot--tail"
+                            onClick={() => setSelectedArea('tail')}
+                            aria-label="Explore tail"
+                            aria-pressed={selectedArea === 'tail'}
+                        />
+                    </div>
                 </div>
-
                 <div className="body-language-information">
                     <h3>Explore body language</h3>
 

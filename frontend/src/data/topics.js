@@ -9,6 +9,7 @@ import remarkableWhiskersCat from '../assets/remarkable-whiskers-cat.png'
 import howCatsBuildTrust from '../assets/how-cats-build-trust.png'
 import catsShowAffection from '../assets/how-cats-show-affection.png'
 import catSleeping from '../assets/why-cats-sleep-so-much.png'
+import catPlaying from '../assets/why-play-matters-to-cats.png'
 
 export const topics = {
     'the-science-behind-kneading': {
@@ -459,6 +460,8 @@ export const topics = {
     'why-play-matters-to-cats': {
         category: 'Everyday Cat Life',
         title: 'Why play matters to cats',
+        image: catPlaying,
+        imgAlt: 'A fluffy cream and chocolate-point cat leaping joyfully towards a yellow butterfly toy.',
         introduction: 'A chasing toy, a rolling ball or a mysterious feather — playtime is about much more than entertainment. It gives cats an outlet for their natural instincts and helps keep both their minds and bodies active.',
 
         article: [
