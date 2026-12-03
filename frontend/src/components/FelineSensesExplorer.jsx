@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import felineSensesCat from '../assets/feline-senses-cat.png'
 
 const senses = [
     {
@@ -49,9 +50,41 @@ function FelineSensesExplorer() {
 
             <div className="interactive-content">
                 <div className="feline-senses-stage">
-                    <p>Senses cat illustration will go here.</p>
+                    <div className="feline-senses-image-wrapper">
+                        <img
+                            src={felineSensesCat}
+                            alt="A fluffy charcoal-grey cat with bright yellow eyes, sitting calmly and looking slightly upwards."
+                            className="feline-senses-cat" />
+                        <button
+                            type="button"
+                            className="feline-senses-hotspot feline-senses-hotspot--hearing"
+                            onClick={() => setSelectedSense('hearing')}
+                            aria-label="Explore hearing"
+                            aria-pressed={selectedSense === 'hearing'}
+                        />
+                        <button
+                            type="button"
+                            className="feline-senses-hotspot feline-senses-hotspot--smell"
+                            onClick={() => setSelectedSense('smell')}
+                            aria-label="Explore smell"
+                            aria-pressed={selectedSense === 'smell'}
+                        />
+                        <button
+                            type="button"
+                            className="feline-senses-hotspot feline-senses-hotspot--touch"
+                            onClick={() => setSelectedSense('touch')}
+                            aria-label="Explore touch"
+                            aria-pressed={selectedSense === 'touch'}
+                        />
+                        <button
+                            type="button"
+                            className="feline-senses-hotspot feline-senses-hotspot--vision"
+                            onClick={() => setSelectedSense('vision')}
+                            aria-label="Explore vision"
+                            aria-pressed={selectedSense === 'vision'}
+                        />
+                    </div>
                 </div>
-
                 <div className="feline-senses-information">
                     <h3>Explore feline senses</h3>
 
