@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
+import catLogo from '../assets/wonderfully-feline-logo.png'
 
 function Header() {
     const [menuOpen, setMenuOpen] = useState(false)
@@ -7,7 +8,12 @@ function Header() {
     return (
         <header className="site-header">
             <Link to="/" className="logo">
-                <span aria-hidden="true">✿</span>
+                <img
+                    src={catLogo}
+                    alt=""
+                    aria-hidden="true"
+                    className="logo-icon"
+                />
                 Wonderfully Feline
             </Link>
 
