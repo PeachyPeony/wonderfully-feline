@@ -30,7 +30,7 @@ const senses = [
 ]
 
 function FelineSensesExplorer() {
-    const [selectedSense, setSelectedSense] = useState('hearing')
+    const [selectedSense, setSelectedSense] = useState(null)
 
     const selectedInfo = senses.find(
         (sense) => sense.id === selectedSense
@@ -102,9 +102,14 @@ function FelineSensesExplorer() {
                     </div>
 
                     <div className="feline-senses-details" aria-live="polite">
-                        <h4>{selectedInfo.name}</h4>
-                        <p>{selectedInfo.explanation}</p>
-                        <p>{selectedInfo.example}</p>
+                        {selectedInfo && (
+                            <>
+
+                                <h4>{selectedInfo.name}</h4>
+                                <p>{selectedInfo.explanation}</p>
+                                <p>{selectedInfo.example}</p>
+                            </>
+                        )}
                     </div>
                 </div>
             </div>

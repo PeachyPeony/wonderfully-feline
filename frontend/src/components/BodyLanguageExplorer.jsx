@@ -36,7 +36,7 @@ const bodyAreas = [
 ]
 
 function BodyLanguageExplorer() {
-    const [selectedArea, setSelectedArea] = useState('posture')
+    const [selectedArea, setSelectedArea] = useState(null)
 
     const selectedInfo = bodyAreas.find(
         (area) => area.id === selectedArea
@@ -115,9 +115,13 @@ function BodyLanguageExplorer() {
                     </div>
 
                     <div className="body-language-details" aria-live="polite">
-                        <h4>{selectedInfo.name}</h4>
-                        <p>{selectedInfo.explanation}</p>
-                        <p>{selectedInfo.example}</p>
+                        {selectedInfo && (
+                            <>
+                                <h4>{selectedInfo.name}</h4>
+                                <p>{selectedInfo.explanation}</p>
+                                <p>{selectedInfo.example}</p>
+                            </>
+                        )}
                     </div>
                 </div>
             </div>

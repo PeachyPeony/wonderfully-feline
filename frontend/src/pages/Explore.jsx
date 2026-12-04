@@ -1,4 +1,5 @@
-import { Link } from 'react-router'
+import { Link, useLocation } from 'react-router'
+import { useEffect } from 'react'
 import BodyLanguageExplorer from '../components/BodyLanguageExplorer'
 import FelineSensesExplorer from '../components/FelineSensesExplorer'
 
@@ -82,6 +83,23 @@ const categories = [
 ]
 
 function Explore() {
+    const location = useLocation()
+
+    useEffect(() => {
+        if (location.hash) {
+            const target = document.getElementById(location.hash.slice(1))
+            target?.scrollIntoView({
+                behavior: 'instant',
+                block: 'start',
+            })
+        } else {
+            window.scrollTo({
+                top: 0,
+                behavior: 'instant',
+            })
+        }
+    }, [location])
+
     return (
         <main className="explore-page">
             <section className="explore-intro">
@@ -106,7 +124,11 @@ function Explore() {
                 </div>
                 <div className="topic-list">
                     {categories.map((category) => (
-                        <div className="topic-category" key={category.name}>
+                        <div
+                            className="topic-category"
+                            id={category.name.toLowerCase().replaceAll(' ', '-').replace('&', 'and')}
+                            key={category.name}
+                        >
                             <h3>{category.name}</h3>
 
                             <ul>

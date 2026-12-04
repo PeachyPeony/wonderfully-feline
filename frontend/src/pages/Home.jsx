@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import '../App.css'
+import { Link } from 'react-router'
 
 import catIllustration from '../assets/wonderfully-feline-cat.png';
 import kneadingCat from '../assets/kneading-cat.png';
@@ -65,35 +66,35 @@ function Home() {
                     </div>
 
                     <div className="category-composition">
-                        <a href="#cat-behaviour" className="category-shape behaviour">
+                        <Link to="/explore#cat-behaviour" className="category-shape behaviour">
                             <span className="category-decoration" aria-hidden="true">🐾</span>
                             <span className="category-name">Cat Behaviour</span>
                             <span className="shape-accent" aria-hidden="true">✦</span>
-                        </a>
+                        </Link>
 
-                        <a href="#cat-communication" className="category-shape communication">
+                        <Link to="/explore#cat-communication" className="category-shape communication">
                             <span className="category-decoration" aria-hidden="true">〰</span>
                             <span className="category-name">Cat Communication</span>
                             <span className="shape-accent" aria-hidden="true">✧</span>
-                        </a>
+                        </Link>
 
-                        <a href="#feline-senses" className="category-shape senses">
+                        <Link to="/explore#feline-senses" className="category-shape senses">
                             <span className="category-decoration" aria-hidden="true">◉</span>
                             <span className="category-name">Feline Senses</span>
                             <span className="shape-accent" aria-hidden="true">✳</span>
-                        </a>
+                        </Link>
 
-                        <a href="#cats-and-humans" className="category-shape humans">
+                        <Link to="/explore#cats-and-humans" className="category-shape humans">
                             <span className="category-decoration" aria-hidden="true">♡</span>
                             <span className="category-name">Cats & Humans</span>
                             <span className="shape-accent" aria-hidden="true">♡</span>
-                        </a>
+                        </Link>
 
-                        <a href="#everyday-cat-life" className="category-shape everyday">
+                        <Link to="/explore#everyday-cat-life" className="category-shape everyday">
                             <span className="category-decoration" aria-hidden="true">z Z</span>
                             <span className="category-name">Everyday Cat Life</span>
                             <span className="shape-accent" aria-hidden="true">✦</span>
-                        </a>
+                        </Link>
 
                         <div className="explore-invitation">
                             <h3>There's always more to discover.</h3>
@@ -103,9 +104,9 @@ function Home() {
                                 facts, fascinating behaviours and delightful discoveries.
                             </p>
 
-                            <a href="#explore" className="explore-button">
+                            <Link to="/explore" className="explore-button">
                                 Explore all topics
-                            </a>
+                            </Link>
                         </div>
                     </div>
                 </section>
