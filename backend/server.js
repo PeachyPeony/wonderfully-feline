@@ -17,8 +17,13 @@ app.get('/', (req, res) => {
     res.send('Welcome to the Cat Fact Jar API! 🐱')
 })
 
-connectDB()
+const startServer = async () => {
+    await connectDB()
 
-app.listen(PORT, () => {
-    console.log(`Cat Fact Jar API is running on port ${PORT}`)
-})
+    app.listen(PORT, () => {
+        console.log(`Cat Fact Jar API is running on port ${PORT}`)
+    })
+
+}
+
+startServer()
